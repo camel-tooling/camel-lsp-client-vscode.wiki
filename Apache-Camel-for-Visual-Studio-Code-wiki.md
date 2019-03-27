@@ -2,8 +2,7 @@ Demos of some Apache Camel for VS Code features
 
 Code-completion for XML DSL
 
-
-![Completion for XML DSL](![](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/imagescompletion.gif) "Completion for XML DSL")
+![Code completion for XML DSL](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/images/imagescompletion.gif)
 
 Code-completion for Java DSL
 ![Completion for Java DSL](./images/completionJava.gif "Completion for Java DSL")
