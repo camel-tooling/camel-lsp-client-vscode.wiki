@@ -5,7 +5,7 @@ Code completion for XML DSL
 ![Code completion for XML DSL](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/images/completion.gif)
 
 Code completion for Java DSL
-![Completion for Java DSL](./images/completionJava.gif "Completion for Java DSL")
+![Completion for Java DSL](././images/completionJava.gif "Completion for Java DSL")
 
 Camel contexts and routes show in the VS Code outline panel and in the *Go > Go to Symbol in File* navigation panel
 ![Navigation Symbol for Camel context and routes for XML DSL](./images/navigationSymbol.gif "Navigation Symbol for Camel route and Camel context for XML DSL")
