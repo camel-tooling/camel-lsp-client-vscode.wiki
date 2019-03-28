@@ -1,4 +1,6 @@
-Demos of some Apache Camel for VS Code features
+DRAFT - work in progress!
+
+Illustrations of some Apache Camel for VS Code features
 
 
 ![Completion for XML DSL](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/images/completion.gif "Completion for XML DSL")
