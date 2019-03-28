@@ -1,5 +1,11 @@
 Demos of some Apache Camel for VS Code features
 
+
+![Completion for XML DSL](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/images/completion.gif "Completion for XML DSL")
+![Completion for Java DSL](./images/completionJava.gif "Completion for Java DSL")
+![Navigation Symbol for Camel routes and Camel Context for XML DSL](./images/navigationSymbol.gif "Navigation Symbol for Camel route and Camel context for XML DSL")
+![Diagnostic for XML DSL](./images/diagnostic.png "Diagnostic for XML DSL")
+
 Code completion for XML DSL
 
 ![Code completion for XML DSL](https://github.com/camel-tooling/camel-lsp-client-vscode/tree/master/images/completion.gif)
