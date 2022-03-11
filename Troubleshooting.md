@@ -14,7 +14,7 @@ it means that a too old version is used. In this specific case, Java 8 although 
 # Non-working or unexpected completion/validation
 
 It is possible to activate logs for communication between Language Server and VS Code client. In command palette, call `Preferences: Open Settings (JSON)` and provide `"LANGUAGE_ID_APACHE_CAMEL.trace.server": "verbose"`.
-Depending on which languages used, it cna be interesting to activate some others traces:
+Depending on which languages used, it can be interesting to activate some others traces:
 - `"yaml.trace.server": "verbose"`
 - `"xml.trace.server": "verbose"`
 - `"java.trace.server": "messages"`
