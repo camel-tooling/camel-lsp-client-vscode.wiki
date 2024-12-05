@@ -15,7 +15,7 @@ it means that a too old version is used. In this specific case, Java 8 although 
 
 ## Camel Language Server logs
 
-The Camel Language Server logs can be found in Java temporary directory (property `java.io.tmpdir`, usually in `/tmp` on Linux and `<user Home>/AppData/Local/Temp` on Windows) and is named `log-camel-lsp.log`.
+The Camel Language Server logs can be found (in subfolder `camel-lsp` since 1.8.0) Java temporary directory (property `java.io.tmpdir`, usually in `/tmp` on Linux and `<user Home>/AppData/Local/Temp` on Windows) and is named `log-camel-lsp.log`.
 
 ## Communication log between VS Code and the Camel Language Server
 
